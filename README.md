@@ -74,6 +74,26 @@ I am an **Applied AI & Machine Learning Engineer** focused on building resilient
     </tr>
     <tr>
       <td>
+        <a href="https://github.com/aashutoshkumarr/cineverse">
+          <strong>🎬 Cineverse</strong>
+        </a>
+        <br/>
+        <em>Full-Stack Streaming & ML RecSys (<a href="https://cineverse-teal-omega.vercel.app">Live Demo</a>)</em>
+      </td>
+      <td>
+        • Dual-layer recommendation engine: <strong>TMDB-5000 Cosine Similarity</strong> locally + zero-dependency <strong>TF-IDF Cosine Similarity</strong> in cloud (~9 ms mean latency).<br/>
+        • Resilient <strong>Vercel static CDN failover</strong> keeping browsing live during backend cold starts.<br/>
+        • Automated unit tests, recommender benchmark suite, <code>oxlint</code>, Dependabot & GitHub Actions CI.
+      </td>
+      <td>
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" /><br/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/Vite_8-646C9A?style=flat-square&logo=vite&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      </td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://github.com/aashutoshkumarr/ai-github-repository-auditorr">
           <strong>🤖 AI GitHub Repository Auditorr</strong>
         </a>
